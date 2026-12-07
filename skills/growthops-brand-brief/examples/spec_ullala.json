@@ -1,0 +1,1012 @@
+{
+ "brand": {
+  "name": "Ullala",
+  "category": "Đồ ngủ, đồ mặc nhà",
+  "lang": "vi",
+  "colors": {
+   "primary": "#FF6666",
+   "secondary": "#BE907D"
+  }
+ },
+ "meta": {
+  "date": "10/2026",
+  "version": "v1",
+  "prepared_by": "Nguyễn Toàn Sao, Partnership Manager, NINA Ecom Center",
+  "contact": "contact@ninanguyen.com.vn · www.ninanguyen.com.vn",
+  "tagline": "Thêm trụ livestream để Ullala tăng tiếp mà không phụ thuộc tệp KOC hẹp",
+  "purpose": "Ullala đang bán khoảng 8 tỷ/tháng trên Shopee và TikTok Shop, và muốn làm livestream volume lớn. File này giúp hai bên chốt 3 việc trước khi NINA lên kế hoạch chi tiết: livestream nhận phần việc gì, đo bằng gì, và phối hợp với các đối tác hiện tại ra sao. Anh/chị điền vào các ô trắng."
+ },
+ "snapshot": {
+  "heard": [
+   {
+    "vi": "Ecom khoảng 8 tỷ/tháng trên Shopee và TikTok Shop. Web khoảng 70 triệu/tháng. AOV khoảng 800k.",
+    "src": "Sao ghi nhận · chưa rõ GMV hay NMV"
+   },
+   {
+    "vi": "Founder đánh giá sản phẩm đang thắng, khách quay lại rất nhiều. Có mẫu mở preorder là bán gần hết.",
+    "src": "Sao ghi nhận"
+   },
+   {
+    "vi": "KOC đúng TA bán tốt và hợp tác lâu, nhưng tệp KOC hẹp. Hoa hồng 6%, tốt lên 10%, có ads cho video KOC.",
+    "src": "Sao ghi nhận"
+   },
+   {
+    "vi": "Kakaonline vận hành 2 sàn. Team nhà booking celeb. Một agency khác lo KOC affiliate.",
+    "src": "Sao ghi nhận"
+   },
+   {
+    "vi": "Ullala muốn livestream daily trên Shopee, TikTok Shop, Meta và làm 1 Megalive bài bản.",
+    "src": "Sao ghi nhận"
+   }
+  ],
+  "hypothesis": [
+   {
+    "vi": "Ullala không thiếu sản phẩm hay nhu cầu. Ullala thiếu một nguồn đơn không phụ thuộc số KOC đúng TA. Livestream daily là nguồn đó."
+   },
+   {
+    "vi": "Thêm agency booking không nới được tệp KOC hẹp. Cho KOC thêm cách kiếm tiền là livestream thì nới được."
+   },
+   {
+    "vi": "Khách trung thành nhưng đang quay lại qua sàn. Web 70 triệu cho thấy Ullala chưa giữ được data để tự gọi khách khi ra BST mới."
+   },
+   {
+    "vi": "4 bên cùng đẩy một SKU. Không có bảng số chung thì khó biết đòn bẩy nào ra đơn rẻ nhất."
+   }
+  ],
+  "focus_nodes": [
+   "traffic",
+   "cost"
+  ],
+  "options": [
+   {
+    "name": "Livestream làm trụ nền",
+    "goal": "Thêm một nguồn NMV ổn định từ livestream 2 sàn trong 90 ngày",
+    "focus": "Livestream daily Shopee và TikTok Shop tại NINA Live Hub. Set riêng Ullala, host NINA. Megalive 12.12",
+    "fit": "Ullala muốn thử nhanh và giữ nguyên Kakaonline, team booking, agency KOC",
+    "tradeoff": "Ít đụng các bên. Chưa giải bài khách quay lại và kênh riêng",
+    "services": "Brand Live · Megalive · clip từ livestream · dashboard chung"
+   },
+   {
+    "name": "Livestream, KOC live và cộng đồng",
+    "goal": "Livestream thành nhịp bán theo từng BST. Khách quay lại đi qua kênh của Ullala",
+    "focus": "PA1, thêm KOC live squad tại Live Hub, Meta live phát song song, cộng đồng Zalo cho khách preorder",
+    "fit": "Ullala muốn giảm phụ thuộc tệp KOC và kéo khách về web, Zalo",
+    "tradeoff": "Cần phối hợp sâu với Kakaonline và team booking. Chậm hơn PA1 khoảng 1–2 tháng",
+    "services": "PA1 · KOC live squad · Meta live · cộng đồng riêng · ra mắt BST tại Ecom Center"
+   }
+  ],
+  "recommend": "NINA đề xuất chạy PA1 trong 60–90 ngày, có cổng đánh giá. Go-live trước 11.11 để chạy thử, Megalive đầu tiên vào 12.12. Qua cổng ngày 90 thì mở PA2 cho BST Xuân và mùa Tết.",
+  "pillars": [
+   {
+    "name": "PEAK · Megalive theo BST",
+    "role": "Mở bán BST mới, 12.12, Tết",
+    "share": ""
+   },
+   {
+    "name": "PROOF · Niềm tin",
+    "role": "Celeb, KOC mẹ bầu và mẹ bỉm, review",
+    "share": ""
+   },
+   {
+    "name": "BASE · Livestream daily",
+    "role": "Live Hub, host NINA, set riêng Ullala",
+    "share": ""
+   },
+   {
+    "name": "SPEED-UP · Đẩy nhanh",
+    "role": "Ads cho video và phiên livestream, flash deal",
+    "share": ""
+   },
+   {
+    "name": "HALO · O2O Ecom Center",
+    "role": "Ra mắt BST, Creator Day cho KOC",
+    "share": ""
+   }
+  ]
+ },
+ "sections": [
+  {
+   "code": "A",
+   "title": "Hiện trạng và cách đang làm",
+   "intro": "NINA cần biết Ullala đang ra số thế nào và ai đang làm phần nào. Livestream phải gắn vào hệ đang chạy, không chạy riêng.",
+   "questions": [
+    {
+     "id": "A1",
+     "layer": "diag",
+     "q": "Doanh số từng tháng trong 6–12 tháng gần nhất, tách Shopee, TikTok Shop, web và Meta? Đó là GMV hay NMV?",
+     "why": "Để biết 8 tỷ/tháng đến từ đâu và mùa nào cao. NINA luôn bắt đầu từ P&L theo kênh.",
+     "known": "Ecom khoảng 8 tỷ/tháng. Web khoảng 70 triệu/tháng. Chưa rõ GMV hay NMV, kỳ nào.",
+     "suggest": "Xuất từ Seller Center, tách GMV và NMV, tách thêm theo nguồn: livestream, video, affiliate, ads, tìm kiếm.",
+     "options": false,
+     "next": "NINA dựng P&L theo kênh và theo nguồn trong 3 ngày làm việc."
+    },
+    {
+     "id": "A2",
+     "layer": "diag",
+     "q": "Từng việc đang do ai làm: Kakaonline, team booking, agency KOC, team nội bộ? KPI và cách tính phí của mỗi bên?",
+     "why": "4 bên cùng đẩy một SKU. Không chung KPI thì dễ tính trùng một đơn.",
+     "known": "Kakaonline: gian hàng, ưu đãi, ads 2 sàn. Team nhà: booking celeb. Agency khác: KOC affiliate.",
+     "suggest": "Ghi thành bảng: việc, bên làm, KPI, cách tính phí. NINA chỉ ra chỗ chồng và chỗ trống.",
+     "options": false,
+     "next": "Dùng để chốt phân vai ở G3."
+    },
+    {
+     "id": "A3",
+     "layer": "diag",
+     "q": "Livestream hiện tại: đã live chưa, trên sàn nào, bao nhiêu giờ/tháng, host là ai, GMV mỗi giờ bao nhiêu?",
+     "why": "Cần mốc xuất phát để đặt mục tiêu livestream.",
+     "known": "Ullala muốn livestream volume lớn trên Shopee, TikTok Shop và Meta.",
+     "suggest": "Nếu đã live, gửi 3 phiên tốt nhất và 3 phiên kém nhất. Nếu chưa, NINA lấy mốc từ 2 tuần chạy thử.",
+     "options": false,
+     "next": "NINA đề xuất khung giờ, độ dài phiên và format."
+    },
+    {
+     "id": "A4",
+     "layer": "diag",
+     "q": "Booking celeb: mỗi tháng bao nhiêu celeb, chi phí bao nhiêu, doanh số 7 ngày và 30 ngày sau đó ra sao?",
+     "why": "Nếu chi phí booking trên 30% doanh số, livestream có thể là nguồn đơn rẻ hơn.",
+     "known": "Team nhà book celeb trước, sau đó mời KOC affiliate bán theo. \"ROAS booking hơn 30%\", cần làm rõ cách tính.",
+     "suggest": "Tách 3 phần: doanh số của celeb, của KOC bán theo, và phần tự nhiên.",
+     "options": false,
+     "next": "NINA đặt CIR của booking cạnh CIR của livestream trên cùng một bảng."
+    },
+    {
+     "id": "A5",
+     "layer": "diag",
+     "q": "KOC affiliate: mỗi tháng bao nhiêu KOC ra đơn? Top 10 KOC chiếm bao nhiêu % GMV affiliate?",
+     "why": "Đo mức phụ thuộc. Chuẩn NINA: sau tháng 3, không creator nào quá 10% GMV.",
+     "known": "Tệp KOC hẹp, phải đúng TA. Hoa hồng 6%, tốt lên 10%. Có ads cho video KOC kèm hoa hồng trên ads.",
+     "suggest": "Xuất báo cáo affiliate theo KOC trong 6 tháng.",
+     "options": false,
+     "next": "NINA vẽ bản đồ KOC theo tầng và tìm khoảng trống."
+    },
+    {
+     "id": "A6",
+     "layer": "diag",
+     "q": "Ads: ngân sách theo sàn, công cụ đang dùng, ROAS theo SKU? Ai sẽ chạy ads cho phiên livestream?",
+     "why": "Phiên livestream thiếu traffic nếu ads không nằm chung kế hoạch với lịch live.",
+     "known": "Kakaonline chạy ads trên 2 sàn. Có ads cho video affiliate.",
+     "suggest": "Livestream có ngân sách ads riêng. Kakaonline chạy, NINA đưa lịch phiên và mục tiêu từng phiên.",
+     "options": false,
+     "next": "Chốt quy trình 3 bên ở G3."
+    },
+    {
+     "id": "A7",
+     "layer": "pov",
+     "q": "NINA đề xuất audit 14 ngày cho livestream, content và cách quy đơn về từng nguồn. Ullala cấp quyền chỉ xem Seller Center và tài khoản ads sau NDA?",
+     "why": "Không có số gốc thì mọi mục tiêu livestream chỉ là đoán.",
+     "known": "",
+     "suggest": "Ký NDA, cấp quyền xem, NINA gửi bản đồ điểm nghẽn sau 14 ngày.",
+     "options": false,
+     "next": "Kết quả audit dùng để chốt PA ở buổi workshop."
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "title": "Sản phẩm, khách hàng và kinh tế đơn vị",
+   "intro": "Livestream bán được hay không phụ thuộc vào hero SKU, khách là ai và hàng có kịp giao. Phần này giúp NINA dựng kịch bản đúng.",
+   "questions": [
+    {
+     "id": "B1",
+     "layer": "diag",
+     "q": "BST và SKU nào tạo 80% doanh số? Mẫu nào mở preorder là gần như bán hết?",
+     "why": "Livestream cần 3–5 hero SKU, mỗi SKU một câu chuyện riêng.",
+     "known": "Có mẫu preorder gần như bán hết. Mỗi mùa có BST mới.",
+     "suggest": "Chọn 3–5 hero SKU cho 90 ngày đầu, cộng 1 BST mới cho Megalive.",
+     "options": false,
+     "next": "NINA dựng kịch bản livestream theo từng hero SKU."
+    },
+    {
+     "id": "B2",
+     "layer": "kpi",
+     "q": "Giá bán thực tế trên từng sàn, AOV, tỷ lệ hủy/hoàn? Đơn hoàn vì size chiếm bao nhiêu?",
+     "why": "Đồ mặc dễ hoàn vì size. Thử đồ trên nhiều dáng người trong livestream giúp giảm hoàn.",
+     "known": "Giá 600k–1 triệu/sản phẩm, AOV khoảng 800k.",
+     "suggest": "NINA tính ngược số đơn và GMV/giờ livestream cần có từ NMV mục tiêu.",
+     "options": false,
+     "next": "Đặt mục tiêu tỷ lệ hoàn riêng cho đơn livestream."
+    },
+    {
+     "id": "B3",
+     "layer": "kpi",
+     "q": "Biên lãi của hero SKU sau giá vốn, phí sàn, vận chuyển, trước marketing? Có thể gửi theo dải.",
+     "why": "Trần CIR của mỗi SKU bằng 80% biên lãi.",
+     "known": "",
+     "suggest": "Gửi theo dải sau khi ký NDA.",
+     "options": false,
+     "next": "NINA đặt trần CIR riêng cho livestream daily, affiliate và Megalive."
+    },
+    {
+     "id": "B4",
+     "layer": "diag",
+     "q": "Tỷ lệ khách mua lại trong 6 và 12 tháng? Khách quay lại mua qua kênh nào?",
+     "why": "Loyalty cao mà web chỉ 70 triệu thì khách đang quay lại qua sàn. Ullala chưa tự gọi được họ.",
+     "known": "Founder nhận định khách quay lại rất nhiều.",
+     "suggest": "Đo từ dữ liệu đơn sàn 6 tháng. Tỷ lệ mua lại cao thì cộng đồng khách preorder là đòn bẩy rẻ.",
+     "options": false,
+     "next": "NINA đề xuất cách giữ data khách ở PA2."
+    },
+    {
+     "id": "B5",
+     "layer": "diag",
+     "q": "Trong tệp khách, mẹ bầu, mẹ bỉm và phụ nữ nội trợ chiếm bao nhiêu? Họ tự mua hay người thân mua tặng?",
+     "why": "Host, set, kịch bản và khung giờ livestream khác nhau theo từng nhóm khách.",
+     "known": "TA: mẹ bầu, mẹ bỉm, phụ nữ household wife.",
+     "suggest": "Giả định: mẹ bỉm xem livestream buổi trưa và tối muộn sau khi con ngủ. NINA chốt sau 2 tuần chạy thử.",
+     "options": false,
+     "next": "NINA đề xuất lịch livestream theo nhóm khách."
+    },
+    {
+     "id": "B6",
+     "layer": "diag",
+     "q": "Khách chọn Ullala thay vì 3 đối thủ đồ ngủ, đồ bầu trên sàn vì điều gì?",
+     "why": "Host phải trả lời được câu \"vì sao Ullala\" trong 3 giây đầu.",
+     "known": "",
+     "suggest": "Các điểm cần Ullala xác nhận: chất vải, thiết kế Hàn Quốc, chi tiết ren, form mặc được khi bầu và cho con bú.",
+     "options": false,
+     "next": "NINA đối chiếu nội dung livestream của top đối thủ."
+    },
+    {
+     "id": "B7",
+     "layer": "diag",
+     "q": "Mỗi BST nhập bao nhiêu hàng? Preorder giao sau bao lâu? Mùa sale xử lý tối đa bao nhiêu đơn/ngày?",
+     "why": "Megalive bán preorder phải giao đúng hẹn. Giao trễ thì hoàn tăng và đánh giá xấu.",
+     "known": "Ullala bán preorder theo từng mẫu.",
+     "suggest": "Chốt số đơn tối đa/ngày và ngày giao preorder trước mỗi Megalive.",
+     "options": false,
+     "next": "NINA dựng kịch bản Megalive theo số tồn thật."
+    },
+    {
+     "id": "B8",
+     "layer": "diag",
+     "q": "Tài sản dùng được ngay: hình và video từ Hàn Quốc, câu chuyện brand từ 1994, celeb đã hợp tác, review? Quyền dùng đến đâu?",
+     "why": "Tài sản niềm tin rẻ và khó sao chép. HQ có thể giới hạn quyền dùng hình.",
+     "known": "",
+     "suggest": "Lập danh mục tài sản dùng được cho livestream và set.",
+     "options": false,
+     "next": "NINA đưa vào set design và kịch bản."
+    },
+    {
+     "id": "B9",
+     "layer": "diag",
+     "q": "Lịch ra BST 12 tháng tới: BST nào, ngày mở preorder, ngày giao hàng?",
+     "why": "Mỗi BST là một lần mở bán. NINA đặt Megalive theo lịch này.",
+     "known": "Đang bán BST Thu Đông 2026.",
+     "suggest": "Gửi lịch dự kiến, kể cả BST Xuân và Tết.",
+     "options": false,
+     "next": "NINA giữ lịch Megalive trước 28 ngày."
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "title": "Gốc vấn đề",
+   "intro": "NINA nêu giả thuyết trước. Ullala xác nhận hoặc phản biện, rồi hai bên kiểm bằng số.",
+   "questions": [
+    {
+     "id": "C1",
+     "layer": "pov",
+     "q": "Giả thuyết NINA: Ullala không thiếu sản phẩm hay nhu cầu. Ullala thiếu một nguồn đơn không phụ thuộc số KOC đúng TA. Ullala có đồng ý?",
+     "why": "Đặt sai vấn đề thì giải đúng cũng vô ích.",
+     "known": "",
+     "suggest": "Kiểm bằng tỷ trọng doanh số theo nguồn 6 tháng. Nếu affiliate đi ngang dù đã tăng hoa hồng, giả thuyết đúng.",
+     "options": false,
+     "next": "Chốt ở buổi workshop."
+    },
+    {
+     "id": "C2",
+     "layer": "diag",
+     "q": "Traffic theo nguồn: tự nhiên, video, livestream, affiliate, ads, tìm kiếm. 6 tháng qua nguồn nào tăng, nguồn nào đi ngang?",
+     "why": "Biết nguồn nào đã chạm trần để biết nên thêm tiền vào đâu.",
+     "known": "",
+     "suggest": "Xuất báo cáo nguồn traffic trên Seller Center.",
+     "options": false,
+     "next": "NINA đặt mục tiêu traffic cho phiên livestream."
+    },
+    {
+     "id": "C3",
+     "layer": "diag",
+     "q": "CVR trang sản phẩm và CVR trong livestream (nếu có)? Khách rơi ở bước nào: chọn size, giá, phí ship?",
+     "why": "Đồ mặc rơi nhiều ở bước chọn size. Thử đồ trực tiếp trong livestream giải được việc này.",
+     "known": "",
+     "suggest": "Rà trang hero SKU trong audit, nhất là bảng size cho mẹ bầu.",
+     "options": false,
+     "next": "NINA đưa phần tư vấn size vào kịch bản livestream."
+    },
+    {
+     "id": "C4",
+     "layer": "diag",
+     "q": "CIR hiện tại của từng đòn bẩy: booking celeb, KOC affiliate, ads, phí Kakaonline? Khoản nào chi nhiều mà ra ít đơn?",
+     "why": "Cắt chỗ tốn tiền trước khi thêm ngân sách cho livestream.",
+     "known": "\"ROAS booking hơn 30%\", cần làm rõ. Hoa hồng affiliate 6–10%.",
+     "suggest": "Lập bảng CIR theo đòn bẩy. Benchmark NINA: Live Hub 10–12%, affiliate 12–15%, Megalive 22–28%.",
+     "options": false,
+     "next": "NINA đề xuất cách chia lại ngân sách ở buổi workshop."
+    },
+    {
+     "id": "C5",
+     "layer": "diag",
+     "q": "KOC đúng TA từ chối hợp tác vì lý do gì? Hoa hồng 6–10% so với các brand đồ mặc nhà khác thì sao?",
+     "why": "Tệp KOC hẹp có thể do TA hẹp, cũng có thể do hoa hồng. Mỗi nguyên nhân cần một cách giải.",
+     "known": "Hoa hồng 6% khi mới join, tốt lên 10%.",
+     "suggest": "Hỏi lại 10 KOC đã từ chối. NINA đối chiếu mức hoa hồng ngành.",
+     "options": false,
+     "next": "Dùng để chọn cách làm ở D5."
+    },
+    {
+     "id": "C6",
+     "layer": "kpi",
+     "q": "Nếu dừng booking và ads 1 tháng, Ullala nghĩ còn giữ được bao nhiêu % doanh số?",
+     "why": "Đo phần doanh số khách tự quay lại. Loyalty càng cao, phần này càng lớn.",
+     "known": "",
+     "suggest": "Ước tính sơ bộ, NINA đối chiếu với B4.",
+     "options": false,
+     "next": "Dùng để tính phần doanh số livestream tạo thêm thật."
+    },
+    {
+     "id": "C7",
+     "layer": "diag",
+     "q": "Theo founder, việc gì đang cản Ullala tăng tiếp? Ullala kiểm chứng bằng số nào?",
+     "why": "NINA đặt nhận định của Ullala cạnh dữ liệu.",
+     "known": "",
+     "suggest": "NINA không gợi ý. Mời Ullala nói trước.",
+     "options": false,
+     "next": "NINA so với giả thuyết C1 ở buổi workshop."
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "title": "Hướng giải và cách triển khai PA1, PA2",
+   "intro": "Mỗi câu có gợi ý cho PA1 và PA2. Anh/chị ghi cách Ullala muốn làm theo từng phương án.",
+   "questions": [
+    {
+     "id": "D0",
+     "layer": "pov",
+     "q": "NINA đề xuất Ullala thêm 2 trụ đang trống: Base là livestream daily, Peak là Megalive theo BST. 90 ngày đầu Ullala ưu tiên trụ nào?",
+     "why": "Affiliate và ads đã có người làm. 2 trụ livestream đang trống.",
+     "known": "",
+     "suggest": "Base trước, Peak vào 12.12.",
+     "options": false,
+     "next": "Chốt thứ tự ở buổi workshop."
+    },
+    {
+     "id": "D1",
+     "layer": "sol",
+     "q": "Livestream daily: chạy cả Shopee và TikTok Shop ngay, hay một sàn trước? Mỗi sàn bao nhiêu giờ/ngày?",
+     "why": "Số giờ quyết định số host, set và ngân sách voucher.",
+     "known": "Ullala muốn livestream volume lớn trên 2 sàn.",
+     "suggest": "PA1: 2 sàn cùng lúc, mỗi sàn 4–6 giờ/ngày tại Live Hub. PA2: TikTok Shop trước 30 ngày, Shopee mở khi đã có kịch bản thắng.",
+     "options": true,
+     "next": "NINA lên lịch phiên và phân host."
+    },
+    {
+     "id": "D2",
+     "layer": "sol",
+     "q": "Host: host NINA dẫn toàn bộ, hay kết hợp với người mẫu là mẹ bầu, mẹ bỉm thật?",
+     "why": "Khách cần thấy đồ trên dáng người giống mình. Đây là lý do mua mạnh nhất với đồ bầu.",
+     "known": "",
+     "suggest": "PA1: host NINA chứng nhận TIMC, set riêng Ullala dựng trong 7 ngày. PA2: host NINA dẫn chính, mời mẹ bầu, mẹ bỉm thật mặc thử theo từng size.",
+     "options": true,
+     "next": "NINA gửi profile host và concept set."
+    },
+    {
+     "id": "D3",
+     "layer": "sol",
+     "q": "Megalive: làm theo mùa sale (12.12, Tết) hay theo ngày mở BST? Add-in hay mua slot?",
+     "why": "Ullala bán theo BST và preorder. Mỗi lần mở BST là một dịp Megalive.",
+     "known": "Ullala muốn làm 1 Megalive bài bản.",
+     "suggest": "PA1: Megalive 12.12, Add-in trước. PA2: Megalive mở bán mỗi BST, gắn preorder, Meta phát song song.",
+     "options": true,
+     "next": "Giữ lịch trước 28 ngày, dry-run D-2."
+    },
+    {
+     "id": "D4",
+     "layer": "sol",
+     "q": "Meta live: chốt đơn ở đâu, ai trả lời inbox, đơn về web hay về sàn?",
+     "why": "Meta live không có giỏ hàng như sàn. Không có khâu chốt đơn thì xem nhiều nhưng ít đơn.",
+     "known": "Ullala muốn livestream cả trên Meta.",
+     "suggest": "PA1: chỉ phát song song trong Megalive, gắn link về web. PA2: Meta live định kỳ cho khách cũ, chốt đơn qua chatbot và Zalo.",
+     "options": true,
+     "next": "Chốt người trả lời inbox trước phiên đầu tiên."
+    },
+    {
+     "id": "D5",
+     "layer": "sol",
+     "q": "KOC: giữ nguyên agency hiện tại, hay thêm KOC live squad tại Live Hub?",
+     "why": "Thêm agency booking không nới được tệp KOC hẹp. Cho KOC thêm cách kiếm tiền là livestream thì nới được.",
+     "known": "Đang có agency nhận KOC affiliate. Ullala vẫn mở cho đối tác mới.",
+     "suggest": "PA1: giữ nguyên, NINA chỉ mời KOC lên phiên Megalive. PA2: 10–20 KOC mẹ bầu, mẹ bỉm livestream trên kênh của họ tại Live Hub. NINA tìm thêm KOC qua cộng đồng Mẹ & Bé.",
+     "options": true,
+     "next": "NINA gửi danh sách KOC đề xuất sau khi chốt TA."
+    },
+    {
+     "id": "D6",
+     "layer": "sol",
+     "q": "Content: cắt clip từ livestream để kéo traffic, hay quay thêm video riêng tại studio NINA?",
+     "why": "Clip từ phiên livestream rẻ và đúng sản phẩm đang bán.",
+     "known": "",
+     "suggest": "PA1: cắt 20–30 clip/tháng từ phiên livestream. PA2: thêm 12–15 video/tháng tại studio NINA theo chủ đề mẹ bầu, mẹ bỉm.",
+     "options": true,
+     "next": "NINA gửi lịch content kèm lịch livestream."
+    },
+    {
+     "id": "D7",
+     "layer": "sol",
+     "q": "Cộng đồng khách preorder: Ullala muốn bắt đầu ngay hay sau 90 ngày? Doanh số từ cộng đồng tính về đâu?",
+     "why": "Cộng đồng cần 2–3 tháng mới ra số đều. Bắt đầu sớm thì kịp mùa Tết.",
+     "known": "",
+     "suggest": "PA1: sau 90 ngày. PA2: mở ngay 1 nhóm Zalo khách preorder, báo trước lịch Megalive và BST mới.",
+     "options": true,
+     "next": "Chốt cách quy doanh số cộng đồng."
+    },
+    {
+     "id": "D8",
+     "layer": "sol",
+     "q": "Ullala có đồng ý dùng một dashboard chung cho Kakaonline, team booking, agency KOC và NINA?",
+     "why": "Dashboard chung là điều kiện để NINA cam kết số.",
+     "known": "",
+     "suggest": "Quy đơn theo nguồn trên Seller Center: đơn đặt trong phiên livestream tính cho livestream. Báo cáo nhanh T+12h sau Megalive.",
+     "options": false,
+     "next": "NINA dựng dashboard trong tuần đầu."
+    },
+    {
+     "id": "D9",
+     "layer": "pov",
+     "q": "Về phí: phí cứng thấp cộng % NMV livestream, thay vì một phí cố định cao?",
+     "why": "Hai bên cùng chịu rủi ro thì cùng tập trung vào NMV.",
+     "known": "",
+     "suggest": "Voucher, ads và hoa hồng KOC chuyển thẳng, không tính lời. Bảng phí gửi sau NDA.",
+     "options": false,
+     "next": "NINA gửi đề xuất phí cùng kế hoạch chi tiết."
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "title": "KPI",
+   "intro": "Chốt cách đo trước, đặt số sau. Mức NINA đưa ra là mức định hướng, chốt sau Brief.",
+   "questions": [
+    {
+     "id": "E1",
+     "layer": "kpi",
+     "q": "Chỉ số chính cho livestream là GMV hay NMV, trước hay sau VAT, lấy số ở đâu?",
+     "why": "Hai bên phải nhìn cùng một con số.",
+     "known": "",
+     "suggest": "NMV sau hủy/hoàn, trước VAT, lấy từ Seller Center theo nguồn livestream.",
+     "options": false,
+     "next": "Ghi vào SOW."
+    },
+    {
+     "id": "E2",
+     "layer": "kpi",
+     "q": "Mục tiêu NMV livestream theo tháng cho 6 tháng tới? Mốc bắt buộc là 12.12 hay Tết?",
+     "why": "Mục tiêu quyết định số giờ livestream, số host và ngân sách voucher.",
+     "known": "",
+     "suggest": "PA1: đặt mục tiêu sau 2 tuần chạy thử. PA2: Ullala đưa con số mong muốn, NINA tính ngược giờ livestream và nguồn lực.",
+     "options": true,
+     "next": "Chốt sau khi đối soát A1 và B2."
+    },
+    {
+     "id": "E3",
+     "layer": "kpi",
+     "q": "Trần CIR cho livestream đã gồm voucher và ads cho phiên chưa? Megalive có trần riêng không?",
+     "why": "Chốt trần từ đầu để kế hoạch không lệch.",
+     "known": "",
+     "suggest": "Mức định hướng: livestream daily tại Live Hub 10–12%, Megalive 22–28%. Chốt sau Brief.",
+     "options": false,
+     "next": "NINA rà CIR mỗi tuần."
+    },
+    {
+     "id": "E4",
+     "layer": "kpi",
+     "q": "Ullala đang tính ROI thế nào: ROAS, ROI tổng hay ROI gia tăng? Mức tối thiểu là bao nhiêu?",
+     "why": "Mỗi bên có thể đang đo một kiểu, nên số không so được với nhau.",
+     "known": "\"ROAS booking hơn 30%\".",
+     "suggest": "Báo cả hai: ROAS theo tuần, ROI gia tăng theo quý.",
+     "options": false,
+     "next": "Ghi định nghĩa vào tab 03."
+    },
+    {
+     "id": "E5",
+     "layer": "kpi",
+     "q": "Sau bao lâu Ullala đánh giá livestream? Điều kiện để mở thêm giờ live hoặc thêm sàn là gì?",
+     "why": "Có cổng đánh giá thì hai bên biết lúc nào tăng, lúc nào dừng.",
+     "known": "",
+     "suggest": "Cổng ngày 45: phiên chạy ổn, GMV/giờ có mốc. Cổng ngày 90: NMV livestream đạt kế hoạch, CIR trong trần.",
+     "options": false,
+     "next": "Ghi cổng vào tab 05."
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "title": "Gói dịch vụ",
+   "intro": "Xem chi tiết ở tab 04. Must-have là phạm vi tối thiểu để livestream ra số.",
+   "questions": [
+    {
+     "id": "F1",
+     "layer": "sol",
+     "q": "Ullala đồng ý nhóm Must-have ở tab 04 là phạm vi tối thiểu?",
+     "why": "Thiếu Must-have thì livestream khó ra số ổn định.",
+     "known": "",
+     "suggest": "Xác nhận từng dòng ở tab 04.",
+     "options": false,
+     "next": "NINA báo phí theo phạm vi đã chốt."
+    },
+    {
+     "id": "F2",
+     "layer": "sol",
+     "q": "Should-have và Nice-to-have mở khi nào?",
+     "why": "Mở theo cổng giúp ngân sách không bị dàn trải.",
+     "known": "",
+     "suggest": "PA1: sau cổng ngày 90. PA2: KOC live squad và cộng đồng mở ngay cùng Megalive 12.12.",
+     "options": true,
+     "next": "Ghi thời điểm mở vào tab 05."
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "title": "Phối hợp, ngân sách và ra quyết định",
+   "intro": "Ullala đang có nhiều đối tác. Phần này chốt ai quyết, ai làm gì, để livestream không bị kẹt giữa các bên.",
+   "questions": [
+    {
+     "id": "G1",
+     "layer": "diag",
+     "q": "Ai quyết cuối, ai duyệt ngân sách, ai duyệt nội dung? Có cần HQ Hàn Quốc duyệt hình, set, kịch bản không?",
+     "why": "Tốc độ duyệt quyết định ngày go-live. Chuẩn NINA là 14 ngày.",
+     "known": "IMO là nhà phân phối độc quyền tại Việt Nam.",
+     "suggest": "Một đầu mối duyệt, phản hồi trong 24 giờ.",
+     "options": false,
+     "next": "NINA tính ngày go-live theo thời gian duyệt."
+    },
+    {
+     "id": "G2",
+     "layer": "diag",
+     "q": "Ngân sách cho livestream 6 tháng và cách giải ngân?",
+     "why": "Ngân sách có trần, giải ngân theo cổng.",
+     "known": "",
+     "suggest": "PA1: theo tháng, mở thêm ở cổng ngày 45 và 90. PA2: theo từng BST.",
+     "options": true,
+     "next": "Chốt ở SOW."
+    },
+    {
+     "id": "G3",
+     "layer": "diag",
+     "q": "Ai lo voucher cho livestream, ads cho phiên, mẫu hàng, CSKH đơn livestream, đổi trả?",
+     "why": "Mỗi việc một đầu mối. Livestream hay hỏng ở khâu voucher và mẫu.",
+     "known": "",
+     "suggest": "Kakaonline giữ gian hàng, voucher và ads. NINA giữ phiên livestream, host, set, kịch bản. Ullala giữ hàng, giá và duyệt nội dung.",
+     "options": false,
+     "next": "NINA gửi bảng phân vai cho 3 bên ký."
+    },
+    {
+     "id": "G4",
+     "layer": "diag",
+     "q": "Ullala muốn go-live khi nào? Đang xem thêm đơn vị livestream nào, tiêu chí chọn là gì?",
+     "why": "Tập trung đúng tiêu chí Ullala dùng để chọn.",
+     "known": "",
+     "suggest": "Go-live trước 11.11 để chạy thử. Megalive đầu tiên 12.12.",
+     "options": false,
+     "next": "NINA chuẩn bị theo tiêu chí Ullala đưa ra."
+    },
+    {
+     "id": "G5",
+     "layer": "pov",
+     "q": "NINA đề xuất chạy thử 60–90 ngày có cổng trước khi ký hợp đồng 12 tháng?",
+     "why": "Rủi ro thấp cho Ullala, bằng chứng rõ cho cả hai bên.",
+     "known": "",
+     "suggest": "Cổng ngày 45 và 90 như E5. Đạt thì ký khung 12 tháng và JBP.",
+     "options": false,
+     "next": "Chốt ở buổi workshop."
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "group": "Doanh số",
+   "items": [
+    {
+     "kpi": "GMV",
+     "def": "Tổng giá trị đơn đặt, trước hủy/hoàn",
+     "formula": "Tổng giá trị đơn đặt",
+     "baseline": "~8 tỷ/tháng ecom, chưa rõ GMV hay NMV",
+     "nina": "Chỉ theo dõi, không dùng để tính phí",
+     "cond": "",
+     "freq": "Hằng ngày"
+    },
+    {
+     "kpi": "NMV",
+     "def": "Doanh số sau hủy/hoàn. Đây là chỉ số chính",
+     "formula": "GMV × (1 − hủy/hoàn)",
+     "baseline": "",
+     "nina": "NMV thường bằng 80–82% GMV",
+     "cond": "Lấy trên Seller Center",
+     "freq": "Hằng ngày"
+    },
+    {
+     "kpi": "NMV livestream",
+     "def": "NMV từ đơn đặt trong phiên livestream",
+     "formula": "Theo nguồn livestream trên Seller Center",
+     "baseline": "",
+     "nina": "Đặt sau 2 tuần chạy thử",
+     "cond": "Tách theo sàn",
+     "freq": "Hằng ngày"
+    },
+    {
+     "kpi": "AOV",
+     "def": "Giá trị trung bình mỗi đơn",
+     "formula": "NMV ÷ số đơn",
+     "baseline": "~800k, chưa đối soát",
+     "nina": "Tăng bằng combo set đôi, quà theo ngưỡng",
+     "cond": "",
+     "freq": "Hằng tuần"
+    },
+    {
+     "kpi": "Hủy/hoàn",
+     "def": "Phần giá trị đơn bị hủy hoặc trả lại",
+     "formula": "1 − NMV ÷ GMV",
+     "baseline": "",
+     "nina": "Tối đa 18–20%. Đơn livestream nên thấp hơn nhờ tư vấn size",
+     "cond": "Tách lý do size",
+     "freq": "Hằng tuần"
+    }
+   ]
+  },
+  {
+   "group": "Hiệu quả chi phí",
+   "items": [
+    {
+     "kpi": "CIR livestream",
+     "def": "Chi phí livestream chia NMV livestream",
+     "formula": "(Phí NINA + voucher phiên + ads phiên) ÷ NMV livestream",
+     "baseline": "",
+     "nina": "Livestream daily tại Live Hub 10–12%",
+     "cond": "Mức định hướng, chốt sau Brief",
+     "freq": "Hằng tuần"
+    },
+    {
+     "kpi": "CIR Megalive",
+     "def": "Chi phí Megalive chia NMV phiên",
+     "formula": "Tổng chi phí phiên ÷ NMV phiên",
+     "baseline": "",
+     "nina": "22–28%",
+     "cond": "Mức định hướng, chốt sau Brief",
+     "freq": "Theo phiên"
+    },
+    {
+     "kpi": "CIR theo đòn bẩy",
+     "def": "So chi phí từng đòn bẩy trên cùng một bảng",
+     "formula": "Chi phí đòn bẩy ÷ NMV đòn bẩy",
+     "baseline": "Booking: \"hơn 30%\", cần làm rõ",
+     "nina": "Live Hub 10–12%, affiliate 12–15%, Megalive 22–28%",
+     "cond": "",
+     "freq": "Hằng tháng"
+    },
+    {
+     "kpi": "Trần CIR theo SKU",
+     "def": "Mức chi tối đa cho mỗi SKU",
+     "formula": "80% × biên lãi",
+     "baseline": "",
+     "nina": "Vượt trần thì cắt",
+     "cond": "Cần B3",
+     "freq": "Hằng tháng"
+    },
+    {
+     "kpi": "ROAS",
+     "def": "NMV từ ads chia chi phí ads",
+     "formula": "NMV ads ÷ chi ads",
+     "baseline": "",
+     "nina": "Theo dõi theo SKU và theo phiên",
+     "cond": "",
+     "freq": "Hằng tuần"
+    },
+    {
+     "kpi": "ROI gia tăng",
+     "def": "Lãi thật livestream tạo thêm so với chi phí",
+     "formula": "(NMV tăng thêm × biên lãi − chi phí) ÷ chi phí",
+     "baseline": "",
+     "nina": "Dương từ tháng 3–4",
+     "cond": "Cần C6",
+     "freq": "Hằng quý"
+    }
+   ]
+  },
+  {
+   "group": "Vận hành livestream",
+   "items": [
+    {
+     "kpi": "GMV/giờ",
+     "def": "GMV trung bình mỗi giờ livestream",
+     "formula": "GMV livestream ÷ giờ livestream",
+     "baseline": "",
+     "nina": "Đặt sau 2 tuần chạy thử",
+     "cond": "Tách theo sàn, khung giờ",
+     "freq": "Hằng ngày"
+    },
+    {
+     "kpi": "Giờ livestream",
+     "def": "Tổng giờ phát mỗi tháng",
+     "formula": "Tổng giờ phát",
+     "baseline": "",
+     "nina": "Theo PA ở D1",
+     "cond": "",
+     "freq": "Hằng tuần"
+    },
+    {
+     "kpi": "Người xem và thời gian xem",
+     "def": "Số người xem cùng lúc và thời gian xem trung bình",
+     "formula": "Số liệu sàn",
+     "baseline": "",
+     "nina": "Tăng dần qua 4 tuần đầu",
+     "cond": "Đổi concept set theo BST",
+     "freq": "Theo phiên"
+    },
+    {
+     "kpi": "Megalive so với ngày thường",
+     "def": "NMV ngày Megalive chia NMV ngày thường",
+     "formula": "NMV ngày Megalive ÷ NMV trung bình 7 ngày trước",
+     "baseline": "",
+     "nina": "Đặt khi chốt kịch bản Megalive",
+     "cond": "",
+     "freq": "Theo phiên"
+    },
+    {
+     "kpi": "Uptime",
+     "def": "Giờ phát ổn định so với giờ kế hoạch",
+     "formula": "Giờ phát ổn định ÷ giờ kế hoạch",
+     "baseline": "",
+     "nina": "Từ 99,5%",
+     "cond": "Có đường truyền dự phòng",
+     "freq": "Hằng tuần"
+    },
+    {
+     "kpi": "Báo cáo",
+     "def": "Thời gian gửi báo cáo sau phiên lớn",
+     "formula": "",
+     "baseline": "",
+     "nina": "Nhanh T+12h, đầy đủ T+48h",
+     "cond": "",
+     "freq": "Theo phiên"
+    },
+    {
+     "kpi": "Go-live",
+     "def": "Từ lúc ký SOW đến phiên đầu tiên",
+     "formula": "",
+     "baseline": "",
+     "nina": "7–14 ngày",
+     "cond": "Duyệt nội dung trong 24 giờ",
+     "freq": "Một lần"
+    }
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "tier": "must",
+   "service": "Brand Live daily trên Shopee và TikTok Shop tại NINA Live Hub",
+   "why": "Đây là trụ Ullala đang thiếu. Tạo nguồn đơn không phụ thuộc số KOC",
+   "standard": "Phiên theo lịch cố định, uptime từ 99,5%",
+   "deliverable": "Lịch phiên, kịch bản, báo cáo ngày"
+  },
+  {
+   "tier": "must",
+   "service": "Set riêng Ullala theo BST và host NINA",
+   "why": "Đồ ngủ cần không gian giống phòng ngủ thật. Host phải tư vấn size cho mẹ bầu",
+   "standard": "Set dựng trong 7 ngày, host chứng nhận TIMC",
+   "deliverable": "Set, profile host, kịch bản tư vấn size"
+  },
+  {
+   "tier": "must",
+   "service": "Megalive theo BST và mùa sale",
+   "why": "Mỗi BST là một lần mở bán. Preorder cần một phiên lớn để gom đơn",
+   "standard": "Giữ lịch 28 ngày, dry-run D-2, có phương án B",
+   "deliverable": "Kịch bản Megalive, báo cáo T+12h và T+48h"
+  },
+  {
+   "tier": "must",
+   "service": "Clip ngắn cắt từ livestream",
+   "why": "Kéo traffic vào phiên và nuôi ads cho phiên",
+   "standard": "Hook 3 giây, đăng trong 24 giờ sau phiên",
+   "deliverable": "20–30 clip/tháng"
+  },
+  {
+   "tier": "must",
+   "service": "Dashboard livestream chung và rà P&L",
+   "why": "4 bên cùng đẩy một SKU. Cần một bảng số để biết đòn bẩy nào rẻ nhất",
+   "standard": "Dashboard ngày, rà CIR mỗi tuần, họp thứ Hai",
+   "deliverable": "Dashboard, báo cáo tuần"
+  },
+  {
+   "tier": "should",
+   "service": "KOC live squad tại Live Hub",
+   "why": "Nới tệp KOC hẹp bằng cách cho KOC thêm thu nhập từ livestream",
+   "standard": "Quy đơn bằng mã creator",
+   "deliverable": "Danh sách KOC, lịch phiên KOC"
+  },
+  {
+   "tier": "should",
+   "service": "Meta live phát song song",
+   "why": "Kéo khách về web và Zalo để Ullala giữ data",
+   "standard": "Có người hoặc chatbot chốt đơn inbox",
+   "deliverable": "Luồng chốt đơn, báo cáo đơn từ Meta"
+  },
+  {
+   "tier": "should",
+   "service": "Cộng đồng Zalo cho khách preorder",
+   "why": "Khách quay lại nhiều. Báo trước BST mới là cách bán rẻ nhất",
+   "standard": "70% nội dung đẩy số, 30% nội dung brand",
+   "deliverable": "Nhóm cộng đồng, lịch nội dung"
+  },
+  {
+   "tier": "should",
+   "service": "Ads cho phiên livestream, phối hợp Kakaonline",
+   "why": "Phiên livestream cần traffic ngay từ phút đầu",
+   "standard": "Ads chỉ đẩy phiên và clip đã ra đơn",
+   "deliverable": "Lịch ads theo phiên"
+  },
+  {
+   "tier": "nice",
+   "service": "Ra mắt BST tại Ecom Center kèm Creator Day",
+   "why": "Tạo tin mới cho mỗi BST, KOC quay UGC tại chỗ",
+   "standard": "Sự kiện E2E, livestream đa sàn tại chỗ",
+   "deliverable": "Sự kiện, UGC, phiên livestream"
+  },
+  {
+   "tier": "nice",
+   "service": "AI live khung giờ thấp điểm",
+   "why": "Thêm giờ bán vào khung đêm khi host nghỉ",
+   "standard": "Qua đối tác công nghệ của NINA, thử 30 ngày",
+   "deliverable": "Báo cáo thử nghiệm"
+  },
+  {
+   "tier": "nice",
+   "service": "CRM và Zalo OA nối về web",
+   "why": "Đưa khách quay lại về kênh riêng, nâng doanh số web",
+   "standard": "Qua đối tác tích hợp của NINA",
+   "deliverable": "Luồng CRM, báo cáo khách quay lại"
+  }
+ ],
+ "roadmap_img": [
+  {
+   "name": "Audit",
+   "time": "Tuần 0–2",
+   "focus": "NDA, quyền xem số, audit, dựng set",
+   "gate": "Chốt PA và cách đo",
+   "key": false
+  },
+  {
+   "name": "Chạy thử",
+   "time": "T11/2026",
+   "focus": "Livestream daily 2 sàn, chạy thử 11.11",
+   "gate": "Ngày 45: phiên ổn, có mốc GMV/giờ",
+   "key": true
+  },
+  {
+   "name": "Megalive",
+   "time": "T12/2026–T1/2027",
+   "focus": "Megalive 12.12 và mùa Tết",
+   "gate": "Ngày 90: NMV đạt kế hoạch",
+   "key": true
+  },
+  {
+   "name": "Mở rộng",
+   "time": "T2–T4/2027",
+   "focus": "KOC live, cộng đồng, Meta, BST Xuân",
+   "gate": "Ký khung 12 tháng, JBP",
+   "key": false
+  }
+ ],
+ "roadmap": [
+  {
+   "phase": "01 Audit và chốt hướng",
+   "time": "Tuần 0–2",
+   "work": "Ký NDA. Cấp quyền xem số. Audit livestream, content, cách quy đơn. Dựng set riêng Ullala. Chốt phân vai với Kakaonline",
+   "gate": "Hai bên chốt PA, cách đo KPI và trần CIR",
+   "brand": "Số liệu ở tab 06, lịch BST, người duyệt"
+  },
+  {
+   "phase": "02 Chạy thử livestream",
+   "time": "Tháng 11/2026",
+   "work": "Livestream daily Shopee và TikTok Shop. Chạy thử 11.11. Cắt clip từ phiên. Dashboard chung chạy từ tuần đầu",
+   "gate": "Ngày 45: phiên chạy đều, GMV/giờ có mốc, uptime từ 99,5%",
+   "brand": "Mẫu hàng đủ size, voucher phiên, duyệt kịch bản"
+  },
+  {
+   "phase": "03 Megalive 12.12 và Tết",
+   "time": "Tháng 12/2026–1/2027",
+   "work": "Megalive 12.12, Add-in trước. Megalive Tết gắn BST mới. Meta phát song song trong Megalive",
+   "gate": "Ngày 90: NMV livestream đạt kế hoạch, CIR trong trần",
+   "brand": "Tồn kho, ngày giao preorder, ưu đãi Megalive"
+  },
+  {
+   "phase": "04 Mở rộng theo PA2",
+   "time": "Tháng 2–4/2027",
+   "work": "KOC live squad. Cộng đồng Zalo khách preorder. Megalive mở BST Xuân. Ra mắt BST tại Ecom Center",
+   "gate": "Ký khung 12 tháng và JBP",
+   "brand": "Duyệt KOC, lịch BST, quyền hình ảnh"
+  }
+ ],
+ "data_checklist": [
+  {
+   "core": true,
+   "item": "GMV và NMV theo tháng, theo sàn, theo nguồn đơn, 6 tháng gần nhất, xuất từ Seller Center",
+   "use": "Dựng P&L, biết livestream đang ở mức nào",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": true,
+   "item": "Phần doanh số từ celeb, KOC affiliate và ads",
+   "use": "Đo mức phụ thuộc và phần tự quay lại",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": true,
+   "item": "Chi phí từng đòn bẩy: booking, hoa hồng, ads, phí đối tác",
+   "use": "So CIR từng đòn bẩy",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": true,
+   "item": "Biên lãi hero SKU, gửi theo dải",
+   "use": "Đặt trần CIR theo SKU",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": true,
+   "item": "Ngân sách livestream và trần CIR cho quý tới",
+   "use": "Chọn PA và số giờ livestream",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Lịch ra BST 12 tháng tới, ngày preorder và ngày giao",
+   "use": "Đặt lịch Megalive",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Tồn kho theo SKU và size, công suất xử lý đơn mỗi ngày",
+   "use": "Kịch bản Megalive theo số tồn thật",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Báo cáo affiliate theo KOC 6 tháng",
+   "use": "Bản đồ KOC, chọn KOC cho live squad",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Số liệu các phiên livestream đã chạy, nếu có",
+   "use": "Mốc xuất phát cho GMV/giờ",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Brand guideline, hình ảnh và quyền dùng từ HQ",
+   "use": "Set design và kịch bản",
+   "owner": "Ullala",
+   "due": ""
+  },
+  {
+   "core": false,
+   "item": "Tỷ lệ khách mua lại và kênh mua lại",
+   "use": "Thiết kế cộng đồng và CRM ở PA2",
+   "owner": "Ullala",
+   "due": ""
+  }
+ ]
+}
